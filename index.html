@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyDataSafe — iCloud Backup for Mac</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f5f5f7; color: #1d1d1f; }
+    header { background: #fff; border-bottom: 1px solid #e0e0e5; padding: 20px 0; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .logo { display: flex; align-items: center; gap: 12px; }
+    .logo-icon { width: 48px; height: 48px; background: linear-gradient(135deg, #0071e3, #00a8e8); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 22px; }
+    .logo-text h1 { font-size: 20px; font-weight: 700; }
+    .logo-text p { font-size: 13px; color: #6e6e73; }
+    main { padding: 56px 0; }
+    .hero { text-align: center; margin-bottom: 48px; }
+    .hero h2 { font-size: 36px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 12px; }
+    .hero p { font-size: 17px; color: #6e6e73; max-width: 520px; margin: 0 auto; line-height: 1.6; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 40px; }
+    .card { background: #fff; border-radius: 16px; padding: 28px 24px; }
+    .card h3 { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: #6e6e73; line-height: 1.55; }
+    .links { margin-top: 48px; text-align: center; display: flex; gap: 20px; justify-content: center; }
+    .links a { color: #0071e3; text-decoration: none; font-size: 15px; }
+    .links a:hover { text-decoration: underline; }
+    footer { text-align: center; padding: 32px 24px; font-size: 13px; color: #6e6e73; border-top: 1px solid #e0e0e5; background: #fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">☁</div>
+        <div class="logo-text">
+          <h1>MyDataSafe</h1>
+          <p>iCloud Backup for Mac</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="hero">
+        <h2>Your iCloud files, safely backed up.</h2>
+        <p>MyDataSafe backs up your iCloud Drive files and iCloud Photos to local storage — automatically, securely, and with AES-256 encryption.</p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <h3>🔒 Private by design</h3>
+          <p>Your files never leave your Mac. No cloud servers, no telemetry, no third-party analytics.</p>
+        </div>
+        <div class="card">
+          <h3>🔑 End-to-end encrypted</h3>
+          <p>Optional AES-256-GCM encryption with keys stored exclusively in your macOS Keychain.</p>
+        </div>
+        <div class="card">
+          <h3>⚡ Incremental backups</h3>
+          <p>Only changed files are copied. SHA-256 integrity verification after every backup.</p>
+        </div>
+        <div class="card">
+          <h3>📸 Photos included</h3>
+          <p>Back up your iCloud Photos library by album, preserving HEIC, RAW, and original formats.</p>
+        </div>
+      </div>
+
+      <div class="links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 MyDataSafe. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>

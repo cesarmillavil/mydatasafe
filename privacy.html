@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — MyDataSafe</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f5f5f7; color: #1d1d1f; line-height: 1.7; }
+    header { background: #fff; border-bottom: 1px solid #e0e0e5; padding: 20px 0; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .logo-icon { width: 40px; height: 40px; background: linear-gradient(135deg, #0071e3, #00a8e8); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 18px; }
+    .logo-text h1 { font-size: 17px; font-weight: 700; }
+    .logo-text p { font-size: 12px; color: #6e6e73; }
+    main { padding: 48px 0; }
+    article { background: #fff; border-radius: 18px; padding: 40px 44px; }
+    article h2 { font-size: 28px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 6px; }
+    .effective { font-size: 14px; color: #6e6e73; margin-bottom: 32px; }
+    h3 { font-size: 17px; font-weight: 600; margin: 32px 0 10px; color: #1d1d1f; }
+    p { font-size: 15px; color: #3d3d3f; margin-bottom: 12px; }
+    ul { margin: 8px 0 12px 20px; }
+    li { font-size: 15px; color: #3d3d3f; margin-bottom: 6px; }
+    .highlight { background: #f0f7ff; border-left: 3px solid #0071e3; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 20px 0; }
+    .highlight p { margin: 0; color: #1d1d1f; font-weight: 500; }
+    a { color: #0071e3; }
+    footer { text-align: center; padding: 32px 24px; font-size: 13px; color: #6e6e73; background: #fff; border-top: 1px solid #e0e0e5; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html">
+        <div class="logo-icon">☁</div>
+        <div class="logo-text">
+          <h1>MyDataSafe</h1>
+          <p>iCloud Backup for Mac</p>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <article>
+        <h2>Privacy Policy</h2>
+        <p class="effective">Effective date: May 24, 2026 &nbsp;·&nbsp; Last updated: May 24, 2026</p>
+
+        <div class="highlight">
+          <p>MyDataSafe does not collect, transmit, or share any personal data. All backup operations happen exclusively on your Mac.</p>
+        </div>
+
+        <h3>1. Overview</h3>
+        <p>MyDataSafe ("the app", "we") is a macOS application that backs up your iCloud Drive files and iCloud Photos to local storage on your Mac. This Privacy Policy explains what data the app accesses, how it is used, and your rights as a user.</p>
+
+        <h3>2. Data we do NOT collect</h3>
+        <p>MyDataSafe does not collect, store, transmit, or share:</p>
+        <ul>
+          <li>Your files, photos, or documents</li>
+          <li>Your iCloud account credentials</li>
+          <li>Usage analytics or crash reports</li>
+          <li>Device identifiers or advertising IDs</li>
+          <li>Location data</li>
+          <li>Any personally identifiable information</li>
+        </ul>
+
+        <h3>3. Data the app accesses locally</h3>
+        <p>To perform its backup function, MyDataSafe accesses the following on your device:</p>
+        <ul>
+          <li><strong>iCloud Drive files:</strong> The app reads files from your iCloud Drive container using Apple's standard file system APIs. Files are never uploaded to any external server — they are copied to a destination folder you choose on your Mac.</li>
+          <li><strong>iCloud Photos library:</strong> If you enable the Photos backup feature, the app reads photo and video assets from your iCloud Photos library using Apple's PhotoKit framework. No photos are transmitted outside your Mac.</li>
+          <li><strong>Destination folder:</strong> The app writes backup copies of your files to a local folder you select via a standard macOS file picker. Access is granted by you and governed by macOS sandbox security.</li>
+          <li><strong>macOS Keychain:</strong> When optional AES-256-GCM encryption is enabled, the app stores a per-project encryption key in your macOS Keychain. This key never leaves your device.</li>
+          <li><strong>User Defaults:</strong> The app saves your preferences (notification settings, UI state, onboarding status) locally on your device using macOS UserDefaults. These preferences are not shared.</li>
+        </ul>
+
+        <h3>4. Encryption</h3>
+        <p>If you enable encryption for a backup project, MyDataSafe encrypts your files using AES-256-GCM before writing them to the destination folder. The encryption key is generated on your device, stored exclusively in the macOS Keychain with the <code>kSecAttrAccessibleWhenUnlocked</code> attribute, and never transmitted anywhere.</p>
+        <p>Manifest files (which contain file metadata and integrity hashes) are protected with HMAC-SHA256 to detect any tampering.</p>
+
+        <h3>5. iCloud sync of preferences</h3>
+        <p>MyDataSafe uses iCloud Key-Value Store (NSUbiquitousKeyValueStore) to sync your backup project configuration between your Macs. This sync is managed by Apple's iCloud infrastructure and is subject to <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a>. Only project metadata (names, schedule settings, file path lists) is synced — no file content is included.</p>
+
+        <h3>6. Subscriptions and payments</h3>
+        <p>MyDataSafe offers an optional Pro subscription (monthly or annual) through Apple's App Store using StoreKit 2. All payment processing is handled entirely by Apple. We do not receive or store your payment details, credit card information, or purchase history. Transaction verification is performed locally using Apple's StoreKit verification APIs.</p>
+        <p>For information about Apple's handling of your purchase data, see <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a>.</p>
+
+        <h3>7. Notifications</h3>
+        <p>MyDataSafe may send local notifications (via Apple's UserNotifications framework) to inform you when a backup completes or if an error occurs. These notifications are generated and displayed on your device only. No notification content is sent to any external server.</p>
+
+        <h3>8. Third-party services</h3>
+        <p>MyDataSafe does not use any third-party analytics, advertising, or tracking SDKs. There are no embedded frameworks from companies like Google, Facebook, Crashlytics, or similar services.</p>
+
+        <h3>9. Data retention</h3>
+        <p>Backup files are stored locally on your Mac in the destination folder you choose. You can delete them at any time using Finder. Removing a project from MyDataSafe does not delete backup files on disk — you retain full control. Encryption keys in the Keychain are deleted if you delete a project or uninstall the app.</p>
+
+        <h3>10. Children's privacy</h3>
+        <p>MyDataSafe is not directed at children under 13. We do not knowingly collect any information from children.</p>
+
+        <h3>11. Changes to this policy</h3>
+        <p>We may update this Privacy Policy from time to time. The effective date at the top of this page reflects when the policy was last updated. Continued use of the app after an update constitutes acceptance of the revised policy.</p>
+
+        <h3>12. Contact</h3>
+        <p>If you have any questions about this Privacy Policy, please use the <a href="support.html">Support page</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 MyDataSafe. All rights reserved. &nbsp;·&nbsp;
+      <a href="index.html">Home</a> &nbsp;·&nbsp;
+      <a href="support.html">Support</a>
+    </div>
+  </footer>
+</body>
+</html>

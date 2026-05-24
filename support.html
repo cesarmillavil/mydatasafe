@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — MyDataSafe</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f5f5f7; color: #1d1d1f; line-height: 1.7; }
+    header { background: #fff; border-bottom: 1px solid #e0e0e5; padding: 20px 0; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .logo-icon { width: 40px; height: 40px; background: linear-gradient(135deg, #0071e3, #00a8e8); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 18px; }
+    .logo-text h1 { font-size: 17px; font-weight: 700; }
+    .logo-text p { font-size: 12px; color: #6e6e73; }
+    main { padding: 48px 0; }
+    .section { background: #fff; border-radius: 18px; padding: 36px 40px; margin-bottom: 20px; }
+    .section h2 { font-size: 22px; font-weight: 700; margin-bottom: 20px; }
+    .section h3 { font-size: 16px; font-weight: 600; margin: 24px 0 8px; }
+    p { font-size: 15px; color: #3d3d3f; margin-bottom: 10px; }
+    ul { margin: 6px 0 12px 20px; }
+    li { font-size: 15px; color: #3d3d3f; margin-bottom: 6px; }
+    .faq-item { border-top: 1px solid #f0f0f5; padding-top: 18px; margin-top: 18px; }
+    .faq-item:first-of-type { border-top: none; margin-top: 0; padding-top: 0; }
+    .faq-q { font-weight: 600; font-size: 15px; margin-bottom: 6px; }
+    .faq-a { font-size: 15px; color: #3d3d3f; }
+    .contact-box { background: #f0f7ff; border-radius: 12px; padding: 24px; }
+    .contact-box p { margin: 0; }
+    a { color: #0071e3; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { text-align: center; padding: 32px 24px; font-size: 13px; color: #6e6e73; background: #fff; border-top: 1px solid #e0e0e5; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html">
+        <div class="logo-icon">☁</div>
+        <div class="logo-text">
+          <h1>MyDataSafe</h1>
+          <p>iCloud Backup for Mac</p>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <div class="section">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+          <p class="faq-q">Where are my backup files stored?</p>
+          <p class="faq-a">MyDataSafe copies your files to a local destination folder you choose on your Mac (an external drive, NAS, or any local directory). Files are never uploaded to any cloud server by the app.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">Does the app modify or delete my iCloud files?</p>
+          <p class="faq-a">No. MyDataSafe is strictly read-only with respect to your iCloud Drive and Photos library. It never writes, renames, moves, or deletes any of your original iCloud files.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">What happens if I delete a project in the app?</p>
+          <p class="faq-a">Deleting a project only removes it from MyDataSafe's configuration. Your backup files on disk are NOT deleted — you retain full control of them in Finder.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">How does encryption work?</p>
+          <p class="faq-a">When you enable encryption for a project, each file is encrypted using AES-256-GCM before being written to your destination folder. The encryption key is stored in your macOS Keychain and never leaves your device. Encrypted files have the <code>.csafe</code> extension.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">Can I restore my files?</p>
+          <p class="faq-a">Yes. From the History tab, select any backup entry and click "Restore…". MyDataSafe will let you choose a destination folder and copy the backed-up files back, decrypting them automatically if they were encrypted.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">What is an incremental backup?</p>
+          <p class="faq-a">An incremental backup copies only files that have changed since the last backup, using SHA-256 checksums and modification dates. This makes subsequent backups much faster and saves disk space.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">Why does the app need Photos library access?</p>
+          <p class="faq-a">The iCloud Photos backup feature (Pro) uses Apple's PhotoKit framework to export your photos and videos. This requires read-only access to your Photos library. The app never modifies your Photos library.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">How do I restore a Pro subscription on a new Mac?</p>
+          <p class="faq-a">Open Settings → Subscription tab → tap "Restore purchases". Your subscription is tied to your Apple ID and will be restored automatically.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">Does the backup run when the Mac is sleeping?</p>
+          <p class="faq-a">No. Scheduled backups run when your Mac is awake. The app uses NSBackgroundActivityScheduler, which macOS will opportunistically run when your Mac is awake and plugged in (if you enable the "require external power" option).</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Contact Support</h2>
+        <p>If you have a question not answered above, found a bug, or need help with a specific scenario, you can reach us through GitHub:</p>
+        <br>
+        <div class="contact-box">
+          <p>📬 <strong>Open an issue on GitHub:</strong><br>
+          <a href="https://github.com/cesarmillavil/CloudSafe/issues" target="_blank">github.com/cesarmillavil/CloudSafe/issues</a><br>
+          <span style="font-size:13px; color:#6e6e73;">Please include your macOS version and a description of the issue.</span></p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 MyDataSafe. All rights reserved. &nbsp;·&nbsp;
+      <a href="index.html">Home</a> &nbsp;·&nbsp;
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
